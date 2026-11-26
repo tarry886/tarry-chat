@@ -1,0 +1,11 @@
+{
+  "packageName": "YOUR_PACKAGE_NAME",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "downloadUrl": "YOUR_APK_DOWNLOAD_URL",
+  "sha256": "YOUR_REAL_APK_HASH",
+  "mandatory": false,
+  "releaseNotes": [
+    "Initial release"
+  ]
+}
